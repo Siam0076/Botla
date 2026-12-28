@@ -1,7 +1,9 @@
 // ==========================================
 // ১. এখানে শুধু তোমার ওয়েবসাইটের লিংকটি বসাবে:
 // ==========================================
-const MY_WEBSITE_URL = "https://yourwebsite.com/api/send-code"; 
+const MY_WEBSITE_URL = "Pathao
+https://pathao.com
+Pathao"; 
 
 // তোমার সেভ করা দুটি নম্বর:
 const PRESET_NUMBERS = [
